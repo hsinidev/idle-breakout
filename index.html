@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+    <link rel="icon" sizes="192x192" href="img/favicon.png" />
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="img/favicon.png" type="image/x-icon" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="pragma" content="no-cache" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta charset="utf-8" />
+    <meta content="img/thumbnail.png" property="og:image" />
+    <meta content="#000000" data-react-helmet="true" name="theme-color" />
+    <meta name="description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!"> 
+    <meta name="author" content="HSINI">
+    <meta name="keywords" content="games, ad blocker, trolls, unblocked games, web games, online games, fun, tags" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="1 days" />
+
+    <!-- Set the title bar of the page -->
+    <title>Idle Breakout - Play Online for Free</title>
+
+    <!-- Set the background colour of the document -->
+    <style>
+      body {
+        background: #000000;
+        color: #cccccc;
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+      }
+
+      canvas {
+        image-rendering: pixelated;
+        -webkit-interpolation-mode: nearest-neighbor;
+        -ms-touch-action: none;
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+      }
+
+      :-webkit-full-screen #canvas {
+        width: 100%;
+        height: 100%;
+      }
+
+      div.gm4html5 {
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+      }
+
+      /* END - Login Dialog Box */
+      :-webkit-full-screen {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  
+    <meta property="og:title" content="Idle Breakout - Play Online for Free">
+    <meta property="og:description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/idle-breakout/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Idle Breakout",
+  "description": "Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!",
+  "url": "https://unlockedgames.io/idle-breakout/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Idle Breakout - Play Online for Free">
+    <meta property="og:description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/idle-breakout/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Idle Breakout",
+  "description": "Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!",
+  "url": "https://unlockedgames.io/idle-breakout/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Idle Breakout - Play Online for Free">
+    <meta property="og:description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/idle-breakout/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Idle Breakout",
+  "description": "Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!",
+  "url": "https://unlockedgames.io/idle-breakout/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Idle Breakout - Play Online for Free">
+    <meta property="og:description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/idle-breakout/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Idle Breakout",
+  "description": "Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!",
+  "url": "https://unlockedgames.io/idle-breakout/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Idle Breakout - Play Online for Free">
+    <meta property="og:description" content="Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/idle-breakout/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Idle Breakout",
+  "description": "Play Idle Breakout online for free. Unblocked and available on all devices. Experience the best Idle Breakout gameplay now!",
+  "url": "https://unlockedgames.io/idle-breakout/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head>
+  <script type="application/javascript" src="/js/main.js"></script>
+  <body>
+    <div align="center" class="gm4html5" id="gm4html5">
+      <!-- Create the canvas element the game draws to -->
+      <canvas id="canvas" width="1024" height="768">
+        <p>Your browser doesn't support HTML5 canvas.</p>
+      </canvas>
+    </div>
+
+    <!-- Run the game code -->
+    <script type="text/javascript" src="html5game/Coding_BreakOut1.js"></script>
+    <script>
+      window.onload = GameMaker_Init;
+    </script>
+    <br />
+    <br />
+  
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h2>Getting to Know Idle Breakout</h2>
+
+Idle Breakout is a popular browser game that has captured the hearts of millions of players worldwide. This engaging idle game requires strategic thinking, patience, and skill to succeed.
+
+<h3>Game Overview</h3>
+<p>The objective of the game is simple yet challenging: clear lines of bricks by using blocks as projectiles to break them down.</p>
+
+<h2>How to Play</h2>
+
+To play Idle Breakout, follow these steps:
+
+- Click on a block to select it for use.
+- Click and drag the selected block in any direction (up, down, left, or right) to move it across the screen.
+- The goal is to clear as many lines of bricks as possible within your allocated time.
+
+<h3>Controls</h3>
+<p>The game uses a variety of controls that are intuitive and easy to use:</p>
+• Left-click to select an empty block for use.
+• Right-click on a selected block to swap it with the previous one.
+• Drag blocks in any direction (up, down, left, or right) using the mouse.
+
+<h3>Objective</h3>
+<p>The game has multiple levels, and each level presents a new challenge. The objective is to clear as many lines of bricks within your allocated time.</p>
+
+<h2>Tips and Tricks for Success</h2>
+
+To succeed in Idle Breakout, follow these tips:
+• Start with smaller blocks to practice your timing and control.
+• Use the 'swap' feature to move multiple blocks at once and optimize your selection.
+• Focus on clearing lines in a specific order (e.g., starting from one end and working your way down).
+• Keep an eye on your block count and adjust your strategy accordingly.
+
+<h3>Why You Should Play It</h3>
+<p>Idle Breakout offers numerous benefits that make it an enjoyable experience for players of all ages:</p>
+• Easy to learn, yet challenging to master.
+• High replayability due to the variable game state.
+• Opportunities for skill-building and improvement.
+• No time limits or pressure to perform (just play to your heart's content).
+
+<h2>Conclusion</h2>
+<p>If you're looking for a fun and engaging idle game that requires strategy and patience, Idle Breakout is an excellent choice. With its simple yet addictive gameplay, this browser game has captured the hearts of millions of players worldwide.</p>
+
+<h3>Game Features</h3>
+<ul>
+<li>Multiple levels with increasing difficulty.
+<li>Variable block count and shapes.
+<li>Optimized for smooth performance on any device.
+<li>Regular updates with new features and content.
+</ul>
+</div>
+<script>
+    // Silently block specific Live Server reload triggers if possible
+    
+</script>
+</body>
+</html>
